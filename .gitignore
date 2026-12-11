@@ -1,0 +1,18 @@
+# Local secrets & credentials (NEVER commit)
+云知声 APIkey.rtf
+*APIkey*
+**/config/api-keys.json
+.env
+.env.*
+
+# OS & Python caches
+.DS_Store
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Intermediate style-prompt generation artifacts (final cloned WAVs are tracked)
+u2-tts-output/voice_clone/参考音频_mono.wav
+u2-tts-output/voice_clone/emotion_transfer/style_candidates/
+u2-tts-output/voice_clone/emotion_transfer/style_*.wav
+u2-tts-output/voice_clone/emotion_transfer/style_*.mp3
